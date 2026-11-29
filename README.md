@@ -14,10 +14,6 @@ ai와 백엔드에 관심이 많습니다.
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white)
 
-## 📂 프로젝트
-| 프로젝트 | 설명 |
-|---|---|
-| [포트폴리오](https://202301383-chan.github.io) | GitHub Pages로 만든 개인 페이지 |
 
 ## 📫 연락처
 - GitHub: [@202301383-chan](https://github.com/202301383-chan)
